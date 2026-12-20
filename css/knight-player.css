@@ -1,0 +1,42 @@
+.knight-player {
+    width: min(100%, 420px, calc(70vh * 432 / 933));
+    aspect-ratio: 432 / 933;
+    overflow: hidden;
+}
+
+.video-frame .knight-player {
+    width: min(100%, calc(78vh * 432 / 933));
+}
+
+.knight-player button,
+.knight-player img,
+.knight-player iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    padding: 0;
+}
+
+.knight-player button {
+    position: relative;
+    cursor: pointer;
+}
+
+.knight-player button::after {
+    content: "▶";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 14px;
+    background: #e60018;
+    color: white;
+    font: 24px/48px sans-serif;
+    width: 68px;
+    text-align: center;
+}
+
+.knight-player button:focus-visible::after {
+    outline: 3px solid white;
+}

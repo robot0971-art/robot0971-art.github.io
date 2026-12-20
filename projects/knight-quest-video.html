@@ -100,6 +100,8 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="../css/knight-player.css">
+    <script defer src="../js/knight-player.js"></script>
 </head>
 
 <body>
@@ -130,10 +132,17 @@
                 <h1>Knight Quest</h1>
             </div>
             <div class="video-frame">
-                <iframe class="feature-video" style="width: 100%; aspect-ratio: 9 / 16; max-width: 420px; border: 0;"
-                    src="https://www.youtube.com/embed/t9oCe8jOchA?playsinline=1" title="Knight Quest 영상"
-                    allow="autoplay; encrypted-media; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <div class="feature-video knight-player">
+                    <button type="button" aria-label="Knight Quest 영상 재생">
+                        <img src="../images/projects/knight-quest-title.png" alt="" width="432" height="933">
+                    </button>
+                    <template>
+                        <iframe
+                            src="https://www.youtube.com/embed/t9oCe8jOchA?playsinline=1&amp;autoplay=1" title="Knight Quest 영상"
+                            allow="autoplay; encrypted-media; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </template>
+                </div>
             </div>
         </div>
     </main>
