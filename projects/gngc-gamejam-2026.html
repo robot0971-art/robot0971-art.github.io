@@ -343,11 +343,14 @@
             </div>
 
             <div class="project-media">
-                <video controls autoplay muted playsinline preload="auto" class="project-video"
-                    poster="../images/projects/gngc-gamejam/gngc-gamejam-1.png">
-                    <source src="../videos/gngc-gamejam-highlight.mp4" type="video/mp4">
-                    브라우저가 동영상 재생을 지원하지 않습니다.
-                </video>
+                <template data-youtube-player>
+                    <iframe class="project-video" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" src="https://www.youtube.com/embed/Req_URKoEZE" title="GNGC Gamejam 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </template>
+                <div class="project-links media-links">
+                    <a href="https://youtu.be/Req_URKoEZE" class="btn btn-primary" target="_blank" rel="noopener">
+                        <i class="fas fa-play" aria-hidden="true"></i> YouTube에서 보기
+                    </a>
+                </div>
                 <img src="../images/projects/gngc-gamejam/gngc-gamejam-1.png" alt="GNGC Gamejam main screenshot"
                     class="main-image gallery-image" data-gallery-index="0">
                 <div class="image-gallery">

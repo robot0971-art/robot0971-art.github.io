@@ -129,11 +129,14 @@
                 <h1>Knight Quest</h1>
             </div>
             <div class="video-frame">
-                <video controls autoplay muted playsinline preload="auto" class="feature-video"
-                    poster="../images/projects/knight-quest-title.png">
-                    <source src="../videos/knight-quest-full.mp4" type="video/mp4">
-                    브라우저가 동영상 재생을 지원하지 않습니다.
-                </video>
+                <template data-youtube-player>
+                    <iframe class="feature-video" style="width: 100%; aspect-ratio: 9 / 16; max-width: 420px; border: 0;" src="https://www.youtube.com/embed/t9oCe8jOchA" title="Knight Quest 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </template>
+                <div class="project-links media-links">
+                    <a href="https://youtu.be/t9oCe8jOchA" class="btn btn-primary" target="_blank" rel="noopener">
+                        <i class="fas fa-play" aria-hidden="true"></i> YouTube에서 보기
+                    </a>
+                </div>
             </div>
         </div>
     </main>

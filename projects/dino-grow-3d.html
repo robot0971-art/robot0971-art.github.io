@@ -207,12 +207,11 @@
             </div>
 
             <div class="project-media">
-                <video class="project-video" controls preload="metadata" poster="../images/projects/dino-evolution-title.png">
-                    <source src="../videos/sequence-01-1080p60-web.mp4" type="video/mp4">
-                    브라우저가 비디오 태그를 지원하지 않습니다.
-                </video>
+                <template data-youtube-player>
+                    <iframe class="project-video" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" src="https://www.youtube.com/embed/C0jVaFx71lA" title="Dino 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </template>
                 <div class="project-links media-links">
-                    <a href="../videos/sequence-01-1080p60-web.mp4" class="btn btn-primary" target="_blank" rel="noopener">
+                    <a href="https://youtu.be/C0jVaFx71lA" class="btn btn-primary" target="_blank" rel="noopener">
                         <i class="fas fa-play"></i> 데모 영상 보기
                     </a>
                 </div>
