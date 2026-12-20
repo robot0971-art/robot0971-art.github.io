@@ -246,11 +246,3 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
 });
-
-
-// Local files cannot send the web origin required by YouTube embeds.
-if (location.protocol === 'http:' || location.protocol === 'https:') {
-    document.querySelectorAll('template[data-youtube-player]').forEach(template => {
-        template.replaceWith(template.content.cloneNode(true));
-    });
-}

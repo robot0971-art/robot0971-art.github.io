@@ -125,14 +125,15 @@
                 <h1>Multiplayer Fishing</h1>
             </div>
             <div class="video-frame">
-                <template data-youtube-player>
-                    <iframe class="feature-video" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" src="https://www.youtube.com/embed/ti1kv50-6yM" title="Multiplayer Fishing 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                <video class="feature-video" controls playsinline preload="none"
+                    src="../videos/multiplayer-fishing.mp4" aria-label="Multiplayer Fishing 영상"></video>
+                <template id="web-player">
+                    <iframe class="feature-video" style="width: 100%; aspect-ratio: 16 / 9; border: 0;"
+                        src="https://www.youtube.com/embed/ti1kv50-6yM?playsinline=1" title="Multiplayer Fishing 영상"
+                        allow="autoplay; encrypted-media; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 </template>
-                <div class="project-links media-links">
-                    <a href="https://youtu.be/ti1kv50-6yM" class="btn btn-primary" target="_blank" rel="noopener">
-                        <i class="fas fa-play" aria-hidden="true"></i> YouTube에서 보기
-                    </a>
-                </div>
+                <script src="../js/project-video.js"></script>
             </div>
         </div>
     </main>
